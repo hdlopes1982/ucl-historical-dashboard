@@ -112,6 +112,7 @@ ucl-historical-dashboard/
 │  └─ UCL_Finals_1955-2023.csv
 └─ images/
    └─ ucl_dashboard_preview.png
+```
 
 ## Preview
 
