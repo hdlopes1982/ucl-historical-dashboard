@@ -113,5 +113,6 @@ ucl-historical-dashboard/
 └─ images/
    └─ ucl_dashboard_preview.png
 
-```markdown
+## Preview
+
 ![Dashboard Preview](images/ucl_dashboard_preview.png)
